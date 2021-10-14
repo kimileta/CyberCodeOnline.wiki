@@ -21,7 +21,7 @@
 * WGO formally adopts BitCoin (BTC) as global currency
 ## 2072
 * WGO amends CAPABLE Act, making Cerebral Accelerators optional but tied to the ability to receive certain benefits
-### 2077
+## 2077
 * April 28 - Shangri-La government adds CAPTCHA to all financial transaction processes via the VERIFY HUMAN Act
 * May 6 - Cybernetic virus AiK0r3.cyn discovered, causing consciousness of those affected to detach from bodies every 30 seconds
 * Sept 16 - Biohazard accident at IntelliCo. Neural Implants Manufacturing Facility in Shangri-La Depot 33 district leaves 400 dead as shares plummet 98%.
